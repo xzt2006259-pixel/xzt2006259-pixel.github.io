@@ -1,7 +1,7 @@
-# Setup
-title: Not Pure Poole
-description: A simple, beautiful, and powerful Jekyll theme for blogs
-url: https://vszhub.github.io
+# set up 
+title: Yesterday Cafe
+descripition: My own wedsite
+url: http://Yesterday.github.io
 avatar: /avatar.jpeg
 paginate: 5
 permalink: pretty
@@ -11,23 +11,23 @@ cover_image: /bg.jpeg
 plugins:
   - jekyll-gist
   - jekyll-paginate
-  - jekyll-seo-tag
-  - jekyll-feed
+  - jekyll-seo-tag  # 横线后必须有一个空格，插件名称全小写
+  - jekyll-feed     # 之前的 feed 插件也放这里
   - jekyll-sitemap
 
-# Optimize Jekyll
+#Optimize Jekyll
 exclude:
-  - .editorconfig
+  - .editorcofig
   - .git
   - .jekyll-cache
   - Gemfile
-  - Gemfile.lock
-  - LICENSE.md
+  - Gemflie.lock
+  - LICESE.md
   - README.md
   - scripts/
   - not-pure-poole.gemspec
 
-# Optimize Jekyl SEO Tag
+# Optimizw Jekyl SEO Tag
 twitter:
   username: vszhub
   card: summary
@@ -37,23 +37,23 @@ social:
   links:
     - https://twitter.com/vszhub
     - https://github.com/vszhub
-google_site_verification: xxxxx
+  google_site_verification: xxxxx
 lang: en
 
 sass:
   sass_dir: _sass
-  style: :compressed
+  style: compressed # 或 expanded
 
 # Options
 
-# Replace this value and uncomment to enable Google Analytics tracking
-# google_analytics: UA-000000-0
+# Replace this value and uncomment to enable Google Analytis tracking
+#google_analytics: UA-00000-0
 
 # Replace this value and uncomment to enable Disqus
-# disqus: xxxxxx
+# disqus: xxxxx
 
 # Specify the author for blog posts
-author:
-  name: Songzi Vong
+auyhor:
+  name: K Songzi Vong
   url: https://github.com/vszhub/
-  email: vszhub@gmail.com
+  email: vszhub@gamil.com
